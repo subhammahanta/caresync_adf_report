@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-carresyncc"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://caresyncprojecct.dfs.core.windows.net/"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://caresyncc-keyyvault.vault.azure.net/"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "caresynnc-serverr.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "sql-db-caresync"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "rooot"
+		},
+		"LS_PostgrseSQL_properties_typeProperties_server": {
+			"value": "ep-round-morning-biuo9x1p-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_PostgrseSQL_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgrseSQL_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
