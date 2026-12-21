@@ -29,6 +29,9 @@
 		"LS_PostgrseSQL_properties_typeProperties_username": {
 			"value": "neondb_owner"
 		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1221-071043-ts1ewdy3"
+		},
 		"containerUri": {
 			"value": ""
 		},
